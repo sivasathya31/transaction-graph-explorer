@@ -1,0 +1,8 @@
+{
+  "nodes": [
+    { "id": "C1", "parentId": "C3", "name": "Cycle 1", "accountNumber": "ACC-C1", "transactions": [] },
+    { "id": "C2", "parentId": "C1", "name": "Cycle 2", "accountNumber": "ACC-C2", "transactions": [] },
+    { "id": "C3", "parentId": "C2", "name": "Cycle 3", "accountNumber": "ACC-C3", "transactions": [] },
+    { "id": "OK", "parentId": null, "name": "Healthy root", "accountNumber": "ACC-OK", "transactions": [] }
+  ]
+}
